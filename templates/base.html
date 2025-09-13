@@ -1,0 +1,29 @@
+<!-- templates/base.html -->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>출결 대시보드</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background:#f7fafc; color:#111827; }
+    header { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+    .container { max-width:1100px; margin:0 auto; }
+    table { width:100%; border-collapse:collapse; background:#fff; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border-radius:8px; overflow:hidden;}
+    th, td { padding:12px 14px; border-bottom:1px solid #eef2f7; text-align:left; }
+    th { background:#f1f5f9; }
+    .chip.present { color: #065f46; font-weight:700; }
+    .chip.absent { color: #b91c1c; font-weight:700; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>BLE 출결 대시보드</h1>
+      <div>Server running</div>
+    </header>
+
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>
